@@ -135,8 +135,7 @@ A web development project focused on recording food items and viewing their fres
 
 - **Prajwalan 2K26:** Participated in a national-level hackathon with the OsteoCare+ project.
 - **VISION-X 2K26:** OsteoCare+ was selected among the Top 7 HealthTech teams.
-- **Google × Kaggle:** Completed the 5-Day Generative AI Intensive Course (2025).
-- **GirlScript Summer of Code:** Open-source contributor.
+
 
 ## Current Learning
 
