@@ -1,20 +1,26 @@
 
 <div align="center">
 
-# Munaga Shanmukha Veera Venkata Siva Sai Teja
+  <img src="./bagger.jpeg" width="100%" alt="Munaga Shanmukha Veera Venkata Siva Sai Teja - AI/ML and Software Developer" />
 
-### AI/ML & Software Developer
+  <h1>Munaga Shanmukha Veera Venkata Siva Sai Teja</h1>
 
-Final-year B.Tech student at SRKR Engineering College, building practical applications with Python, machine learning and modern web technologies.
+  <h3>AI/ML & Software Developer</h3>
 
-<p>
-  <a href="https://github.com/saitejamunaga2412">
-    <img src="https://img.shields.io/badge/GitHub-Visit_Profile-7B263A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:saitejamunaga24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-C08A46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+  <p>
+    Final-Year B.Tech Student | Artificial Intelligence & Machine Learning
+    <br/>
+    SRKR Engineering College
+  </p>
+
+  <p>
+    <a href="mailto:saitejamunaga24@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact_Me-C65D32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+    <a href="https://github.com/saitejamunaga2412">
+      <img src="https://img.shields.io/badge/GitHub-View_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    </a>
+  </p>
 
 </div>
 
@@ -22,14 +28,15 @@ Final-year B.Tech student at SRKR Engineering College, building practical applic
 
 ## About Me
 
-I'm a final-year B.Tech student specializing in **Artificial Intelligence and Machine Learning** at **SRKR Engineering College**.
+I'm **Munaga Shanmukha Veera Venkata Siva Teja**, a final-year B.Tech student specializing in Artificial Intelligence and Machine Learning at SRKR Engineering College.
 
-My background combines software development, Python programming, database management and machine learning. I enjoy building applications from the initial idea through frontend development, backend implementation and database integration.
+I have a software development background and enjoy building practical applications that combine full-stack development, artificial intelligence, and machine learning.
 
-- **Software Development:** Full-stack web applications, REST APIs and backend development.
-- **AI & Machine Learning:** Data processing, model development and AI-powered applications.
-- **Current Interests:** Deep Learning, LLM applications and Retrieval-Augmented Generation (RAG).
-- **Career Interests:** AI/ML Engineering and Software Development opportunities.
+- Interested in AI Engineering, Machine Learning, and Full-Stack Development.
+- Experience developing web applications and backend APIs.
+- Exploring computer vision, deep learning, and LLM-based applications.
+- Interested in building practical and scalable software solutions.
+- Completed the Infosys Springboard Virtual Internship.
 
 ---
 
@@ -37,126 +44,130 @@ My background combines software development, Python programming, database manage
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+</p>
 
 ### Frontend Development
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>
 
 ### Backend Development
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-444444?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+</p>
 
 ### Databases
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
 
-### Machine Learning & Data Science
+### AI / Machine Learning & Computer Vision
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-### AI & LLM Technologies
-
-![FAISS](https://img.shields.io/badge/FAISS-3568A8?style=flat-square)
-![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-7356A5?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-087E8B?style=flat-square)
+<p>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge" alt="YOLOv8"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" alt="XGBoost"/>
+</p>
 
 ### Developer Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
+</p>
 
 ---
 
 ## Featured Projects
 
-### 01. InterviewPilot AI
+### 01. Food Freshness Monitoring System
 
-**AI-Assisted Interview and Placement Preparation Platform**
+**Full-Stack AI-Powered Food Freshness Monitoring Application**
 
-An AI-powered web application focused on helping candidates prepare for technical interviews and placement activities through structured practice workflows and AI-assisted feedback.
+A web application combining full-stack development and computer vision technologies for food freshness monitoring and image-based analysis.
 
-**Project Highlights:**
-- Interview preparation workflows.
-- Frontend and backend integration.
-- AI/API integrations.
+**Frontend:** React, Vite, React Router
 
-**Technologies:** React, FastAPI, Python and AI/API integrations.
+**Backend:** Node.js, Express.js
 
-[View Repository →](https://github.com/saitejamunaga2412/interview-pilot-ai)
+**Database:** MongoDB
+
+**AI / Machine Learning:** Python, FastAPI, TensorFlow, Keras, MobileNetV2, YOLOv8, OpenCV
+
+[View Repository](https://github.com/saitejamunaga2412/Food-freshness-monitoring-system)
 
 ---
 
-### 02. OsteoCare+
+### 02. InterviewPilot AI
+
+**AI-Powered Interview and Placement Preparation Platform**
+
+An AI-assisted interview preparation and coding platform designed to help candidates practise technical interviews, solve coding problems, and improve their interview performance.
+
+**Frontend:** React 19, Vite 7, Tailwind CSS v4
+
+**Backend:** Python 3.11, FastAPI
+
+**Database:** MongoDB, MongoDB Atlas
+
+**Integrations:** Google Gemini REST API, Judge0
+
+[View Repository](https://github.com/saitejamunaga2412/interview-pilot-ai)
+
+---
+
+### 03. OsteoCare+
 
 **Machine Learning-Based Osteoporosis Risk Prediction**
 
-A healthcare-focused machine learning project developed for a hackathon to explore osteoporosis risk prediction using relevant user-provided health information.
+A healthcare-focused machine learning project developed to explore osteoporosis risk prediction using user-provided information.
 
-**My Contribution:**
-- Team Lead.
-- Problem statement selection.
-- Technology stack selection.
-- Backend development.
-- Database management.
+**My Contribution:** Team lead; contributed to problem selection, technology decisions, backend development, and database management.
 
-**Technologies:** Python, Flask, XGBoost and SQLite.
+**Main Stack:** Python, Flask, XGBoost, SQLite, Flutter
 
-[View Repository →](https://github.com/saitejamunaga2412/OsteoCare-plus-)
+[View Repository](https://github.com/saitejamunaga2412/OsteoCare-plus-)
 
 ---
 
-### 03. Heart Disease Prediction
+### 04. Heart Disease Prediction
 
-**Machine Learning Prediction with Django**
+**Machine Learning-Based Heart Disease Prediction Web Application**
 
-A machine learning project that connects a prediction workflow with a Django web application. Users can submit health-related parameters and view the application's prediction output.
+A Django-based web application that integrates a machine learning model to predict heart disease from user-provided health parameters.
 
-**Project Highlights:**
-- Machine learning prediction workflow.
-- Health-related input processing.
-- Django web application integration.
+**Main Stack:** Python, Django, SQLite, scikit-learn, HTML, CSS, Bootstrap
 
-**Technologies:** Python, Django and Machine Learning.
-
-[View Repository →](https://github.com/saitejamunaga2412/Heart-disease-prediction)
-
----
-
-### 04. Food Freshness Monitoring System
-
-**Web-Based Food Freshness Tracking Application**
-
-A web development project focused on recording food items and viewing their freshness status.
-
-**Project Highlights:**
-- Food item tracking.
-- Freshness information management.
-- Web interface development.
-
-**Technologies:** JavaScript, HTML and CSS.
-
-[View Repository →](https://github.com/saitejamunaga2412/Food-freshness-monitoring-system)
+[View Repository](https://github.com/saitejamunaga2412/Heart-disease-prediction)
 
 ---
 
@@ -164,48 +175,37 @@ A web development project focused on recording food items and viewing their fres
 
 ### Infosys Springboard — Virtual Internship
 
-Successfully completed an **Infosys Springboard Virtual Internship**.
+Completed the Infosys Springboard Virtual Internship.
 
 ---
 
-## Currently Learning
+## Current Focus
 
-- Deep Learning and practical Machine Learning workflows.
-- LLM application development and RAG systems.
-- Backend engineering and API development.
-- Software testing and system design.
-- Data Structures and Algorithms.
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=saitejamunaga2412&show_icons=true&hide_border=true&bg_color=F7F1E8&title_color=7B263A&text_color=594A42&icon_color=C08A46" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saitejamunaga2412&layout=compact&hide_border=true&bg_color=F7F1E8&title_color=7B263A&text_color=594A42" alt="Most Used Languages"/>
-
-</div>
+- Strengthening Machine Learning and Deep Learning fundamentals.
+- Building practical AI-powered applications.
+- Exploring Computer Vision and image analysis.
+- Learning Large Language Models and Retrieval-Augmented Generation (RAG).
+- Improving backend engineering and API design.
+- Practising Data Structures and Algorithms for technical interviews.
 
 ---
 
-## Contact
+## Let's Connect
 
 <div align="center">
 
-<a href="mailto:saitejamunaga24@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-7B263A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+  <a href="mailto:saitejamunaga24@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-C65D32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 
-<a href="https://github.com/saitejamunaga2412">
-  <img src="https://img.shields.io/badge/GitHub-Follow-594A42?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+  <a href="https://github.com/saitejamunaga2412">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 
-</div>
+  <br/><br/>
 
-<div align="center">
+  <h3>Building Intelligent Applications.</h3>
 
-*Thank you for visiting my profile.*
+  <p>Learning Continuously • Engineering Solutions • Creating Impact</p>
 
 </div>
