@@ -17,8 +17,8 @@
     <a href="mailto:saitejamunaga24@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact_Me-C65D32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
-    <a href="https://github.com/saitejamunaga2412">
-      <img src="https://img.shields.io/badge/GitHub-View_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <a href="https://www.linkedin.com/in/saitejamunaga2412">
+      <img src="https://img.shields.io/badge/LinkedIn-View_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
   </p>
 
